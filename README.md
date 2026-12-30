@@ -1,161 +1,60 @@
-# Boris Baudel 👋
-### Applied Physics • Control • State Estimation • Space Engineering
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-State%20Estimation-success">
-  <img src="https://img.shields.io/badge/Field-Applied%20Physics-blue">
-  <img src="https://img.shields.io/badge/Domain-Space%20Systems-black">
-  <img src="https://img.shields.io/badge/Methods-Kalman%20%7C%20EKF%20%7C%20RTS-orange">
-</p>
-
----
-
-## 🧠 About Me
-
-Graduate student in **Applied Physics and Space Engineering**,  
-specialized in **modeling, estimation, and uncertainty analysis of physical systems**.
-
-Core themes of my work:
-
-- Physics-based modeling  
-- State estimation & observers  
-- Signal & image processing  
-- Noise modeling & uncertainty propagation  
-- Scientific computing & simulation  
-- Space & sensing systems  
-
----
-
-## 🚀 Featured Projects
-
-### 📌 Uncertainty-aware SST Anomaly Monitoring  
-🔗 https://github.com/borisbaudel/Uncertainty-aware-SST-Anomaly-Monitoring
-
-**Objective**  
-Development of an end-to-end pipeline for **regional sea surface temperature (SST) anomaly detection** using NOAA OISST satellite data.
-
-**Technical Content**
-
-- Construction of daily climatology baseline (1991–2020)
-- Latitude-weighted regional averaging
-- SST anomaly computation
-- Local-level **Kalman Filter (KF)** implementation
-- **Rauch–Tung–Striebel (RTS) smoothing**
-- Explicit uncertainty propagation & noise modeling
-
-**Key Aspects**
-
-- Separation of climate signal vs measurement noise  
-- Estimation under noisy / incomplete observations  
-- Uncertainty-aware diagnostics  
-- Reproducible scientific workflow  
-
----
-
-### 📌 Quantum / Estimation / Signal Processing  
-
-**Objective**  
-Modeling and estimation techniques for **quantum and optical measurement systems**.
-
-**Technical Content**
-
-- Optical cavity modeling  
-- Homodyne detection simulation  
-- Phase estimation in noisy environments  
-- Kalman / Extended Kalman Filter (EKF)  
-- Noise & observability analysis  
-
-**Key Aspects**
-
-- Estimation of hidden quantum/optical states  
-- Photon-limited / low-SNR regimes  
-- Physics-consistent simulation  
-
----
-
-### 📌 Research & Internship Work (UCL)  
-🔗 https://github.com/borisbaudel/Internship-UCL
-
-**Context**  
-Research internship focused on **experimental characterization of a precision sensor**  
-(atomic magnetometer for electromagnetic induction imaging).
-
-**Technical Content**
-
-- Signal processing pipelines  
-- Noise reduction & filtering  
-- Image reconstruction / analysis  
-- Python / MATLAB data workflows  
-
-**Key Aspects**
-
-- Experimental data analysis  
-- Weak signal extraction  
-- Measurement uncertainty  
-
-and much more... 
-
----
-
-## 🛰️ Research Experience
-
-**Master Project : Signals and Systems Laboratory (L2S), CentraleSupélec**  
-- Physical modeling of optical measurement systems  
-- Kalman / EKF for phase & signal estimation  
-- Noise propagation & uncertainty analysis  
-
-**Master Thesis in Physics : German Aerospace Center (DLR), Ulm (6 Months Internship)**  
-- FEM simulations (COMSOL)  
-- Microwave / sub-mm component design  
-- Instrument response & sensitivity analysis
-- NV centers
-- Can't publish
-  
-**Master Thesis in Space Engineering : Airbus, Toulouse(6 Months Internship)**  
-- Experimental optical systems  
-- Calibration & performance characterization  
-- Signal processing for photon-limited regimes
-- Can't publish
-
-**University College London (UCL) (3 Months)**  
-- Precision sensor characterization  
-- Signal & image processing  
-
-**Internship in Aerospace Engineering (CNES) (2 Months + Student Project)** 
-- Mechanical Design of SolidWorks for pre-study biliquid rocket  
-- Lagrange equations for Thrust vectorial control
-- Simulink and Solidworks simulator for Thrust vectorial control 
-- Can't publish
-  
-**Summer Internship in INVAP** 
-- Continium mechanics for thrust measurement
--  Can't publish
----
-
-## 🛠️ Technical Skills
-
-**Modeling & Simulation**  
-Physical system modeling • Numerical simulation • FEM (COMSOL)
-
-**Programming & Tools**  
-Python (NumPy, SciPy, Jupyter) • MATLAB / Simulink • Git • Linux • LaTeX
-
-**Signal Processing & Estimation**  
-Kalman filtering (KF / EKF) • RTS smoothing • Noise modeling • Observer design
-
----
-
-## 🌍 Current Focus
-
-🎓 M.Sc. Space Engineering, Control Engineering – CentraleSupélec  
-🎓 Research Year in Quantum Technologies – Ecole Normale Supérieure (ENS) Paris-Saclay  
-🎓 B.Sc. & M.Sc. in Physics - University of Le Mans
-🎓 B.Sc & ENS degree in Mechatronics - Ecole Normale Supérieure (ENS) Rennes
-🎓 French Preparatory classes for the "Grandes Ecoles"
-
----
-
-## 📫 Contact
-
-🌐 Website → https://www.borisalexandrebaudel.com  
-✉️ Email → boris.baudel@student-cs.fr
+# Boris Baudel
+ 
+PhD candidate in adaptive optics for laser satellite communications, Delft Center for Systems and Control, TU Delft.
+ 
+Website: [borisalexandrebaudel.com](https://www.borisalexandrebaudel.com) · [borisbaudel.github.io](https://borisbaudel.github.io) · [LinkedIn](https://www.linkedin.com/in/boris-alexandre-baudel/)
+ 
+## Research interests
+ 
+- State estimation and filtering (Kalman, extended Kalman, smoothing)
+- Adaptive optics and wavefront sensing
+- Optical measurement and quantum-optical sensing
+- Control and uncertainty analysis for space systems
+ 
+## Current work
+ 
+Since January 2027, I am a PhD candidate at TU Delft working on tomographic wavefront estimation and control for ground-to-satellite laser links. As preparation, I wrote an adaptive-optics simulation library in Python (wavefront-sensor model, tomographic Kalman filter, estimation of wind speeds and turbulent-layer heights, validated against Cramér–Rao bounds).
+ 
+## Selected projects
+ 
+**Uncertainty-aware SST anomaly monitoring**
+Pipeline for regional sea surface temperature anomalies from NOAA OISST data: daily climatology (1991–2020), latitude-weighted averaging, local-level Kalman filter and Rauch–Tung–Striebel smoothing, with explicit noise and uncertainty modelling.
+[Repository](https://github.com/borisbaudel/Uncertainty-aware-SST-Anomaly-Monitoring)
+ 
+**Optical phase estimation from homodyne detection**
+Estimation of a drifting optical phase from noisy homodyne data in cavity sensing. Observability bound on the estimation error, and an extended Kalman filter with adaptive measurement angle. Poster at IEEE qCCL 2026; manuscript under review.
+ 
+**Atomic magnetometer for electromagnetic induction imaging**
+Analysis pipeline in Python and MATLAB: lineshape fitting, denoising and image reconstruction.
+[Repository](https://github.com/borisbaudel/Internship-UCL)
+ 
+## Experience
+ 
+| Period | Position | Institution |
+|---|---|---|
+| 2027 – | PhD candidate, Systems and Control | TU Delft |
+| Apr. 2026 – Oct. 2026 | Master's thesis, experimental quantum communications for satellites | Airbus Defence and Space, Toulouse |
+| Sept. 2025 – Apr. 2026 | Research project, quantum estimation for optical detection | CentraleSupélec / CNRS |
+| Mar. 2025 – Sept. 2025 | Master's thesis, diamond NV-centre sensor | German Aerospace Center (DLR), Ulm |
+| May 2024 – Aug. 2024 | Research internship, atomic magnetometry | University College London |
+| Jul. 2023 – Aug. 2023 | Internship, space department | INVAP, Argentina |
+| May 2023 – Jul. 2023 | Bachelor's thesis, rocket mechanical design and control models | CNES, Paris |
+ 
+## Education
+ 
+- M2 Aerospace and Space Engineering, control major: CentraleSupélec, Université Paris-Saclay (2025–2026)
+- Research year in quantum technologies (ArteQ): ENS Paris-Saclay (2024–2025)
+- ENS diploma in engineering sciences, mechatronics: ENS Rennes (2022–2026)
+- BSc Physics and MSc Applied Physics: Le Mans Université (2022–2026)
+- Classes préparatoires, PTSI-PT: Lycée Marie Curie (2019–2022)
+- ESA Alpbach Summer School and Post-Alpbach, space mission design (2024)
+ 
+## Skills
+ 
+Python (NumPy, SciPy, JAX, PyTorch), MATLAB/Simulink, C/C++ (basic), Git, Linux, LaTeX, COMSOL Multiphysics, SolidWorks.
+Methods: Kalman and extended Kalman filtering, particle filters, state-space models, optimal control, Fisher information, maximum likelihood.
+Laboratory: optical benches, single-photon detection, lock-in detection, vector network analysis.
+ 
+## Contact
+ 
+boris.baudel@pm.me
